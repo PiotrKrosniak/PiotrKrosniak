@@ -1,4 +1,4 @@
-# Piotr Krosniak
+# Peter K.
 ### Data platforms, cloud engineering and applied AI
 
 I build systems that turn operational data into decisions. My work with UNICEF has included integrating vaccine stock reports, migrating a global health platform to Azure and building an AI assistant that handles more than 5,000 interactions a month.
